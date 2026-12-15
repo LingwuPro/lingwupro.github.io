@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Chen Zhao | Renmin University of China</title>
+<meta name="description" content="Chen Zhao is a master's student at Renmin University of China researching test-time scaling for robotics, action verification and vision-language-action models.">
+<meta name="author" content="Chen Zhao">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg class="icons" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+  <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+  <symbol id="i-scholar" viewBox="0 0 24 24"><path d="m1 9 11-5 11 5-11 5zM5.5 11.2v6Q12 22 18.5 17.2v-6M22 10v6"/></symbol>
+  <symbol id="i-github" viewBox="0 0 24 24"><path stroke="none" fill="currentColor" d="M12 .7a11.6 11.6 0 0 0-3.66 22.6c.58.1.79-.25.79-.56v-2.17c-3.22.7-3.9-1.37-3.9-1.37-.52-1.34-1.28-1.7-1.28-1.7-1.06-.72.08-.7.08-.7 1.17.08 1.78 1.19 1.78 1.19 1.04 1.77 2.73 1.26 3.39.96.1-.75.4-1.26.74-1.55-2.57-.29-5.28-1.29-5.28-5.73 0-1.26.45-2.3 1.2-3.11-.12-.3-.52-1.47.12-3.07 0 0 .98-.31 3.2 1.19a11.25 11.25 0 0 1 5.79 0c2.22-1.5 3.2-1.19 3.2-1.19.64 1.6.24 2.77.12 3.07.75.81 1.2 1.85 1.2 3.11 0 4.45-2.72 5.43-5.3 5.72.42.36.79 1.06.79 2.14v3.21c0 .31.21.67.8.56A11.6 11.6 0 0 0 12 .7Z"/></symbol>
+  <symbol id="i-pdf" viewBox="0 0 24 24"><path d="M14 2.5H5v19h14v-14zM14 3v5h5M8.5 12.5h7m-7 4h5"/></symbol>
+  <symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M3 12h18"/></symbol>
+  <symbol id="i-bib" viewBox="0 0 24 24"><path d="M9 3C3 3 9 12 3 12c6 0 0 9 6 9M15 3c6 0 0 9 6 9-6 0 0 9-6 9"/></symbol>
+</svg>
+<main>
+<header id="about">
+  <div class="intro">
+    <h1>Chen Zhao</h1>
+    <p>I’m a master’s student at <a href="https://www.ruc.edu.cn/">Renmin University of China</a>, advised by <a href="https://xiaojingzi.github.io/">Prof. Jing Zhang</a>. I joined the <a href="https://info.ruc.edu.cn/">School of Information</a> in 2025.</p>
+    <p>I study <strong>test-time scaling for robotics</strong>. How can robots use extra computation at inference time to choose better actions and recover from mistakes?</p>
+    <p>I’m currently an intern at <strong>Xiaomi MiMo</strong>, working on embodied intelligence. During previous internships, I was a core contributor to VLA pretraining for <a href="#zr0">ZR-0</a> at Zhipu AI’s X-Lab and <a href="#mr0">MR-0</a> at Meituan’s LongCat Frontier.</p>
+    <nav aria-label="Contact and profiles">
+      <a href="mailto:zhaochen100@ruc.edu.cn" title="zhaochen100@ruc.edu.cn"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg>Email</a>
+      <a href="https://scholar.google.com/citations?user=8-5Eg9UAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a>
+      <a href="https://github.com/LingwuPro" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub</a>
+    </nav>
+  </div>
+  <button class="portrait" aria-label="View full portrait"><img src="assets/chen-zhao.jpg" alt="Chen Zhao in a straw hat by a field of corn" fetchpriority="high"></button>
+</header>
+<section id="research" aria-labelledby="research-title">
+  <div class="heading">
+    <h2 id="research-title">Research</h2>
+    <div class="filters" role="group" aria-label="Filter research">
+      <button aria-pressed="true" data-filter="all">All</button>
+      <button aria-pressed="false" data-filter="0">Publications</button>
+      <button aria-pressed="false" data-filter="1">Technical Reports</button>
+      <button aria-pressed="false" data-filter="2">Preprints</button>
+    </div>
+  </div>
+  <p class="note">* Equal contribution</p>
+  <p class="sr" role="status"></p>
+  <article id="tokenpb" data-kind="0">
+  <button class="figure" aria-label="Enlarge figure for TokenPB: Enabling VLA Action Self-Verification via VLM Token Probability Bucketing"><img src="assets/tokenpb.webp" alt="How TokenPB learns action buckets and scores candidate actions at inference"><img src="assets/tokenpb-results.webp" alt="Training loss and task success under single-sample and best-of-16 inference"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2603.18091" target="_blank" rel="noopener noreferrer">TokenPB: Enabling VLA Action Self-Verification via VLM Token Probability Bucketing</a></h3>
+    <p class="authors"><strong>Chen Zhao</strong>, Zhuoran Wang, Haoyang Li, Shifeng Bao, Guanlin Li, Youhe Feng, Yang Li, Jie Tang, Jing Zhang</p>
+    <p class="venue">NeurIPS 2026</p>
+    <p class="summary">TokenPB ranks candidate actions using the VLA’s own token probabilities, so a robot can use extra inference time to choose what to do next.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2603.18091" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://github.com/RUCKBReasoning/TokenPB" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@inproceedings{zhao2026tokenpb,
+  title = {{TokenPB: Enabling VLA Action Self-Verification via VLM Token Probability Bucketing}},
+  author = {Chen Zhao and
+            Zhuoran Wang and
+            Haoyang Li and
+            Shifeng Bao and
+            Guanlin Li and
+            Youhe Feng and
+            Yang Li and
+            Jie Tang and
+            Jing Zhang},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year = {2026},
+  url = {https://arxiv.org/abs/2603.18091}
+}</template>
+  </div>
+</article>
+<article id="roborecover" data-kind="0">
+  <button class="figure" aria-label="Enlarge figure for RoboRecover: Benchmarking Robot Policy Recovery under Execution Deviations"><img src="assets/roborecover.webp" alt="Initial-state evaluation and recovery after a grasp goes off course"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2609.28952" target="_blank" rel="noopener noreferrer">RoboRecover: Benchmarking Robot Policy Recovery under Execution Deviations</a></h3>
+    <p class="authors">Yang Li<sup>*</sup>, <strong>Chen Zhao</strong><sup>*</sup>, Zhuoran Wang, Jiankang Wang, Chao Shao, Yihan Lin, Haitao Shen, Jing Zhang</p>
+    <p class="venue">AAAI 2027</p>
+    <p class="summary">RoboRecover tests whether a robot can finish a task after a mistake by replaying the steps that led to it and letting the policy take over.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2609.28952" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://github.com/RUCKBReasoning/RoboRecover" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@inproceedings{li2027roborecover,
+  title = {{RoboRecover: Benchmarking Robot Policy Recovery under Execution Deviations}},
+  author = {Yang Li and
+            Chen Zhao and
+            Zhuoran Wang and
+            Jiankang Wang and
+            Chao Shao and
+            Yihan Lin and
+            Haitao Shen and
+            Jing Zhang},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  note = {Accepted},
+  year = {2027},
+  url = {https://arxiv.org/abs/2609.28952}
+}</template>
+  </div>
+</article>
+<article id="sp3" data-kind="0">
+  <button class="figure" aria-label="Enlarge figure for SP³: Enhancing Structured Pruning via PCA Projection"><img src="assets/sp3.webp" alt="SP³ projection matrices in attention and feed-forward layers"></button>
+  <div class="details">
+    <h3><a href="https://aclanthology.org/2024.findings-acl.187/" target="_blank" rel="noopener noreferrer">SP³: Enhancing Structured Pruning via PCA Projection</a></h3>
+    <p class="authors">Yuxuan Hu, Jing Zhang, Zhe Zhao, <strong>Chen Zhao</strong>, Xiaodong Chen, Cuiping Li, Hong Chen</p>
+    <p class="venue">Findings of ACL 2024</p>
+    <p class="summary">SP³ uses principal component analysis to find and prune redundant dimensions in transformer models.</p>
+    <div class="links"><a href="https://aclanthology.org/2024.findings-acl.187.pdf" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://github.com/RUCKBReasoning/SP3" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@inproceedings{hu2024sp3,
+  title = {{SP$^{3}$: Enhancing Structured Pruning via PCA Projection}},
+  author = {Yuxuan Hu and
+            Jing Zhang and
+            Zhe Zhao and
+            Chen Zhao and
+            Xiaodong Chen and
+            Cuiping Li and
+            Hong Chen},
+  booktitle = {Findings of the Association for Computational Linguistics: ACL 2024},
+  pages = {3150--3170},
+  doi = {10.18653/v1/2024.findings-acl.187},
+  year = {2024},
+  url = {https://aclanthology.org/2024.findings-acl.187/}
+}</template>
+  </div>
+</article>
+<article id="mr0" data-kind="1">
+  <button class="figure" aria-label="Enlarge figure for MR-0: A Vision-Language-Action Foundation Model for Desktop Manipulation"><img src="assets/mr0.webp" alt="Overview of Meituan-Robotics-0"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2611.08577" target="_blank" rel="noopener noreferrer">MR-0: A Vision-Language-Action Foundation Model for Desktop Manipulation</a></h3>
+    <p class="authors"><span class="short">Meituan Robotics Team, Caicheng Wang, <strong>Chen Zhao</strong>, Chengpeng Jin, et al.</span><span class="long" hidden>Meituan Robotics Team, Caicheng Wang, <strong>Chen Zhao</strong>, Chengpeng Jin, Duo Xu, Fengjiao Chen, Guanglu Wan, Heqing Yang, Jia Wang, Jiacong Zhou, Jie Hu, Jiyuan Ru, Lingfeng Zhang, Linjiang Huang, Manyuan Zhang, Ningchu Liu, Shijie Zhou, Si Liu, Shuo Li, Tianyi Zhang, Xi Zhang, Xin Chen, Xuezhi Cao, Xunliang Cai, Yanbin Zeng, Yang Yang, Yang Yi, Yanli Tan, Yifu Xu, Yimeng Jia, Yuchen Tang, Yuchen Xie, Yuxiang Zheng, Zerwei Chng, Zilong Huang, Zipeng Ye, Ziyuan Qin, Ziqin Wang</span> <button class="expand" aria-expanded="false" data-total="38">Show all 38 authors</button></p>
+    <p class="venue">Technical Report · 2026</p>
+    <p class="summary">MR-0 is a vision-language-action model for tabletop manipulation, including tasks that require precise coordination between two arms.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2611.08577" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://meituan-robotics.github.io/Meituan-Robotics-0/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-web"></use></svg>Project</a> <a href="https://github.com/Meituan-Robotics/Meituan-Robotics-0" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{meituan2026mr0,
+  title = {{Meituan-Robotics-0: A Vision-Language-Action Foundation Model for Desktop Manipulation}},
+  author = {{Meituan Robotics Team} and
+            Caicheng Wang and
+            Chen Zhao and
+            Chengpeng Jin and
+            Duo Xu and
+            Fengjiao Chen and
+            Guanglu Wan and
+            Heqing Yang and
+            Jia Wang and
+            Jiacong Zhou and
+            Jie Hu and
+            Jiyuan Ru and
+            Lingfeng Zhang and
+            Linjiang Huang and
+            Manyuan Zhang and
+            Ningchu Liu and
+            Shijie Zhou and
+            Si Liu and
+            Shuo Li and
+            Tianyi Zhang and
+            Xi Zhang and
+            Xin Chen and
+            Xuezhi Cao and
+            Xunliang Cai and
+            Yanbin Zeng and
+            Yang Yang and
+            Yang Yi and
+            Yanli Tan and
+            Yifu Xu and
+            Yimeng Jia and
+            Yuchen Tang and
+            Yuchen Xie and
+            Yuxiang Zheng and
+            Zerwei Chng and
+            Zilong Huang and
+            Zipeng Ye and
+            Ziyuan Qin and
+            Ziqin Wang},
+  year = {2026},
+  eprint = {2611.08577},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2611.08577}
+}</template>
+  </div>
+</article>
+<article id="zr0" data-kind="1">
+  <button class="figure" aria-label="Enlarge figure for ZR-0: Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision"><img src="assets/zr0.webp" alt="ZR-0 vision-language backbone and action expert"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2606.30552" target="_blank" rel="noopener noreferrer">ZR-0: Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision</a></h3>
+    <p class="authors">Haoyang Li, Guanlin Li, Youhe Feng, <strong>Chen Zhao</strong>, Zhuoran Wang, Yang Li, Qizhe Wei, Shifeng Bao, Haitao Shen, Yihan Zhao, Tong Yang, Jing Zhang</p>
+    <p class="venue">Technical Report · 2026</p>
+    <p class="summary">ZR-0 learns to reason about objects and actions from detailed annotations of robot demonstrations. At inference, it can act without generating a reasoning trace.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2606.30552" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://github.com/RUCKBReasoning/ZR-0" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{li2026zr0,
+  title = {{Training Vision-Language-Action Models with Dense Embodied Chain-of-Thought Supervision}},
+  author = {Haoyang Li and
+            Guanlin Li and
+            Youhe Feng and
+            Chen Zhao and
+            Zhuoran Wang and
+            Yang Li and
+            Qizhe Wei and
+            Shifeng Bao and
+            Haitao Shen and
+            Yihan Zhao and
+            Tong Yang and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2606.30552},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2606.30552}
+}</template>
+  </div>
+</article>
+<article id="interactvla" data-kind="2">
+  <button class="figure" aria-label="Enlarge figure for InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation"><img src="assets/interactvla.webp" alt="How geometric targets guide robot motion in InteractVLA"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2611.22584" target="_blank" rel="noopener noreferrer">InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation</a></h3>
+    <p class="authors"><strong>Chen Zhao</strong><sup>*</sup>, Zipeng Ye<sup>*</sup>, Shifeng Bao, Yihan Lin, Haitao Shen, Yining Luo, Yuchen Xie, Jing Zhang</p>
+    <p class="venue">Preprint · 2026</p>
+    <p class="summary">InteractVLA lets an agent guide a pretrained robot policy toward a target pose and inspect the motion the policy proposes.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2611.22584" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://lingwupro.github.io/InteractVLA/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-web"></use></svg>Project</a> <a href="https://github.com/LingwuPro/InteractVLA" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{zhao2026interactvla,
+  title = {{InteractVLA: Turning VLAs into Interactive Tools for Agentic Robotic Manipulation}},
+  author = {Chen Zhao and
+            Zipeng Ye and
+            Shifeng Bao and
+            Yihan Lin and
+            Haitao Shen and
+            Yining Luo and
+            Yuchen Xie and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2611.22584},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2611.22584}
+}</template>
+  </div>
+</article>
+<article id="aoe" data-kind="2">
+  <button class="figure" aria-label="Enlarge figure for What Limits Cross-Task Generalization in World Action Models?"><img src="assets/aoe.webp" alt="Comparing recorded and predicted futures with a shared inverse dynamics model"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2610.16641" target="_blank" rel="noopener noreferrer">What Limits Cross-Task Generalization in World Action Models?</a></h3>
+    <p class="authors"><strong>Chen Zhao</strong>, Zipeng Ye, Yihan Lin, Yuchen Xie, Jing Zhang</p>
+    <p class="venue">Preprint · 2026</p>
+    <p class="summary">We compare actions recovered from recorded and predicted videos to isolate why world action models struggle with unfamiliar tasks.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2610.16641" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{zhao2026aoe,
+  title = {{What Limits Cross-Task Generalization in World Action Models?}},
+  author = {Chen Zhao and
+            Zipeng Ye and
+            Yihan Lin and
+            Yuchen Xie and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2610.16641},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2610.16641}
+}</template>
+  </div>
+</article>
+<article id="ads" data-kind="2">
+  <button class="figure" aria-label="Enlarge figure for Flow-Support-Weighted Proposals for Test-Time Verified VLA Policies"><img src="assets/ads.webp" alt="Test-time sampling, training and proposal diversity"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2610.14588" target="_blank" rel="noopener noreferrer">Flow-Support-Weighted Proposals for Test-Time Verified VLA Policies</a></h3>
+    <p class="authors"><strong>Chen Zhao</strong>, Zipeng Ye, Haitao Shen, Guanlin Li, Yuchen Xie, Jing Zhang</p>
+    <p class="venue">Preprint · 2026</p>
+    <p class="summary">Action Dynamic Sampling trains a policy to propose distinct, plausible actions so a verifier has more choices at test time.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2610.14588" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{zhao2026ads,
+  title = {{Flow-Support-Weighted Proposals for Test-Time Verified VLA Policies}},
+  author = {Chen Zhao and
+            Zipeng Ye and
+            Haitao Shen and
+            Guanlin Li and
+            Yuchen Xie and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2610.14588},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2610.14588}
+}</template>
+  </div>
+</article>
+<article id="roboharn" data-kind="2">
+  <button class="figure" aria-label="Enlarge figure for RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation"><img src="assets/roboharn.webp" alt="Learning from task-level and action-level failures"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2609.37583" target="_blank" rel="noopener noreferrer">RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation</a></h3>
+    <p class="authors">Shifeng Bao, Fanding Huang, Yihan Lin, Youhe Feng, Guanlin Li, <strong>Chen Zhao</strong>, Yang Li, Jiawei He, Cheng Chi, Jing Zhang</p>
+    <p class="venue">Preprint · 2026</p>
+    <p class="summary">RoboHarn-Evo uses feedback from repeated attempts to refine what a robot knows about task steps and object interactions.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2609.37583" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://ruckbreasoning.github.io/RoboHarn-Evo/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-web"></use></svg>Project</a> <a href="https://github.com/RUCKBReasoning/RoboHarn-Evo" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{bao2026roboharn,
+  title = {{RoboHarn-Evo: Evolving Hierarchical Physical Knowledge for Self-Improving Robotic Manipulation}},
+  author = {Shifeng Bao and
+            Fanding Huang and
+            Yihan Lin and
+            Youhe Feng and
+            Guanlin Li and
+            Chen Zhao and
+            Yang Li and
+            Jiawei He and
+            Cheng Chi and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2609.37583},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2609.37583}
+}</template>
+  </div>
+</article>
+<article id="gripper" data-kind="2">
+  <button class="figure" aria-label="Enlarge figure for Enabling a Unified Cross-Domain Representation for Two-Finger Gripper Manipulation via Interaction-Centric Modeling"><img src="assets/gripper.webp" alt="Representing interactions between a gripper, a held object and its target"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2609.31207" target="_blank" rel="noopener noreferrer">Enabling a Unified Cross-Domain Representation for Two-Finger Gripper Manipulation via Interaction-Centric Modeling</a></h3>
+    <p class="authors">Guanlin Li, Shifeng Bao, Yihan Zhao, Haitao Shen, Haoyang Li, <strong>Chen Zhao</strong>, Tong Yang, Jie Tang, Jing Zhang</p>
+    <p class="venue">Preprint · 2026</p>
+    <p class="summary">We describe manipulation in a shared gripper coordinate frame so robots with different two-finger grippers can learn from the same demonstrations.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2609.31207" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{li2026gripper,
+  title = {{Enabling a Unified Cross-Domain Representation for Two-Finger Gripper Manipulation via Interaction-Centric Modeling}},
+  author = {Guanlin Li and
+            Shifeng Bao and
+            Yihan Zhao and
+            Haitao Shen and
+            Haoyang Li and
+            Chen Zhao and
+            Tong Yang and
+            Jie Tang and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2609.31207},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2609.31207}
+}</template>
+  </div>
+</article>
+<article id="jepa" data-kind="2">
+  <button class="figure" aria-label="Enlarge figure for JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling"><img src="assets/jepa.webp" alt="Joint-embedding world modeling and action generation in JEPA-WAM"></button>
+  <div class="details">
+    <h3><a href="https://arxiv.org/abs/2608.09381" target="_blank" rel="noopener noreferrer">JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling</a></h3>
+    <p class="authors">Yihan Lin, Jiawei He, Shifeng Bao, <strong>Chen Zhao</strong>, Yang Li, Xiaobo Wang, Yan Wang, Cheng Chi, Jing Zhang</p>
+    <p class="venue">Preprint · 2026</p>
+    <p class="summary">JEPA-WAM learns to predict how the scene will change in a compact feature space and uses those predictions to generate robot actions.</p>
+    <div class="links"><a href="https://arxiv.org/pdf/2608.09381" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-pdf"></use></svg>Paper</a> <a href="https://spritewithoutice.github.io/JEPA_WAM/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-web"></use></svg>Project</a> <a href="https://github.com/SpriteWithoutIce/JEPA_WAM" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-github"></use></svg>Code</a> <button class="cite"><svg class="icon" aria-hidden="true"><use href="#i-bib"></use></svg>BibTeX</button></div>
+    <template>@misc{lin2026jepa,
+  title = {{JEPA-WAM: Learning Vision-Language-Action Policies with Joint-Embedding World Modeling}},
+  author = {Yihan Lin and
+            Jiawei He and
+            Shifeng Bao and
+            Chen Zhao and
+            Yang Li and
+            Xiaobo Wang and
+            Yan Wang and
+            Cheng Chi and
+            Jing Zhang},
+  year = {2026},
+  eprint = {2608.09381},
+  archivePrefix = {arXiv},
+  url = {https://arxiv.org/abs/2608.09381}
+}</template>
+  </div>
+</article>
+</section>
+<footer><span>© 2026 Chen Zhao</span><a href="#about">Back to top</a></footer>
+</main>
+<dialog aria-labelledby="dialog-name">
+  <div class="dialog-head"><h2 id="dialog-name"></h2><button aria-label="Close" class="close">×</button></div>
+  <div class="citation"><pre tabindex="0"></pre><button class="copy" aria-live="polite">Copy BibTeX</button></div>
+  <img class="large" hidden alt=""><img class="large secondary" hidden alt="">
+</dialog>
+</body>
+</html>
